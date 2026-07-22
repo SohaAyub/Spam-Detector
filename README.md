@@ -1,12 +1,12 @@
-# 📧 Spam Detector using Machine Learning
+Spam Detector using Machine Learning
 
-## 📖 Overview
+Overview
 
 This project uses Natural Language Processing (NLP) and Machine Learning to classify SMS messages as **Spam** or **Ham (Not Spam)**.
 
 ---
 
-## 🎯 Objectives
+Objectives
 
 - Clean and preprocess text messages
 - Convert text into numerical features using TF-IDF
@@ -16,7 +16,7 @@ This project uses Natural Language Processing (NLP) and Machine Learning to clas
 
 ---
 
-## 🛠 Technologies Used
+Technologies Used
 
 - Python
 - Pandas
@@ -29,7 +29,7 @@ This project uses Natural Language Processing (NLP) and Machine Learning to clas
 
 ---
 
-## 📂 Project Structure
+Project Structure
 
 ```text
 Spam-Detector/
@@ -43,7 +43,7 @@ Spam-Detector/
 
 ---
 
-## 📊 Machine Learning Workflow
+Machine Learning Workflow
 
 1. Load Dataset
 2. Explore Data
@@ -55,7 +55,7 @@ Spam-Detector/
 
 ---
 
-## 📈 Evaluation Metrics
+Evaluation Metrics
 
 - Accuracy
 - Precision
@@ -65,13 +65,13 @@ Spam-Detector/
 
 ---
 
-## 📚 Dataset
+Dataset
 
 SMS Spam Collection Dataset
 
 ---
 
-## 👨‍💻 Author
+Author
 
 Soha Ayub
 
